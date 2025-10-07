@@ -1,0 +1,12 @@
+# WordPress-ის ფაილები, რომლებიც არ უნდა აიტვირთოს
+wp-content/uploads/
+wp-content/cache/
+wp-content/blogs.dir/
+wp-content/upgrade/
+
+# კონფიგურაციის ფაილი, რომელიც ლოკალურია
+wp-config.php
+
+# დროებითი და სისტემური ფაილები
+.DS_Store
+*.log
